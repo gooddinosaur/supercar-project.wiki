@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1u5SIk6YugrDazTvzdQt4VmU8hs8I1hqPrtTT6wKVHgk/edit?usp=sharing
+Project proposal link: https://docs.google.com/document/d/1u5SIk6YugrDazTvzdQt4VmU8hs8I1hqPrtTT6wKVHgk/edit?usp=sharing
