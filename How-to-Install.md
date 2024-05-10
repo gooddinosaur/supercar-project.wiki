@@ -1,7 +1,7 @@
 ## Installation
 1. Clone the project
 ```
-> git clone https://github.com/gooddinosaur/supercar-project.git
+git clone https://github.com/gooddinosaur/supercar-project.git
 ```
 2. Navigate to the project directory
 > cd 
