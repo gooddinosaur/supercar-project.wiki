@@ -5,8 +5,10 @@
 2. Navigate to the project directory
 > cd 
 
-3. Install the requirements.txt
-> pip install -r requirements.txt
+3. Install the requirements
+```
+pip install -r requirements.txt
+```
 
 4. Run the project
 ```
