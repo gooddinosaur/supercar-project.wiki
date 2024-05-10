@@ -1,6 +1,6 @@
 ## Required python __
 ## Data
-Data sources: [Data Link](https://www.kaggle.com/datasets/rkiattisak/sports-car-prices-dataset)
+Data sources: [Link to data source](https://www.kaggle.com/datasets/rkiattisak/sports-car-prices-dataset)
 ## Installation
 1. Clone the project
 ```
