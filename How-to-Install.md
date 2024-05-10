@@ -1,4 +1,4 @@
-## Required python __
+## Required python version >= 3.11
 ## Data
 Data sources: [Link to data source](https://www.kaggle.com/datasets/rkiattisak/sports-car-prices-dataset)
 ## Installation
