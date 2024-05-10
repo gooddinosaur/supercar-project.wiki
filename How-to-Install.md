@@ -9,4 +9,6 @@
 > pip install -r requirements.txt
 
 4. Run the project
-> python supercar_app.py
+```
+python supercar_app.py
+```
